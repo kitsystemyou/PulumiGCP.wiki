@@ -13,7 +13,7 @@ sudo apt-get update && sudo apt-get install google-cloud-cli
 
 必要があれば操作したいリソースに応じて `google-cloud-cli-app-engine-go` など入れる
 
-# 認証
+## 認証
 ```
 gcloud auth application-default login
 ```
