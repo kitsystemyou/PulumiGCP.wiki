@@ -1,6 +1,6 @@
-# およそ最初にやること
-## gcloud コマンドを入れる
-[公式ドキュメント](https://cloud.google.com/sdk/docs/install?hl=ja#deb)
+# At first
+## install gcloud
+[Document](https://cloud.google.com/sdk/docs/install?hl=ja#deb)
 
 ```
 # Debian/Ubuntu
@@ -11,11 +11,12 @@ echo "deb [signed-by=/usr/share/keyrings/cloud.google.gpg] https://packages.clou
 sudo apt-get update && sudo apt-get install google-cloud-cli
 ```
 
-必要があれば操作したいリソースに応じて `google-cloud-cli-app-engine-go` など入れる
+Install other package if you need.
+e.g. `google-cloud-cli-app-engine-go`
 
 ## 認証
 ```
 gcloud auth application-default login
 ```
 
-ブラウザが開いたらGCPに権限のある Google アカウントでログイン
+Login with Google Account bind the GCP Project After browser open.
