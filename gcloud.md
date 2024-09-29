@@ -14,7 +14,7 @@ sudo apt-get update && sudo apt-get install google-cloud-cli
 Install other package if you need.
 e.g. `google-cloud-cli-app-engine-go`
 
-## 認証
+## Authentication
 ```
 gcloud auth application-default login
 ```
