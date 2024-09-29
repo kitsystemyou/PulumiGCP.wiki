@@ -20,3 +20,23 @@ gcloud auth application-default login
 ```
 
 Login with Google Account bind the GCP Project After browser open.
+
+## Create SA(Service Account)
+and create iam policy and bind them.
+
+```
+> gcloud iam service-accounts create pulumi-test-sa --project {project_id}
+Created service account [pulumi-test-sa].
+
+> gcloud projects add-iam-policy-binding {project_id} --member='serviceAccount:pulumi-test-sa@gce-kubernetes-432911.iam.gserviceaccount.com' --role='roles/storage.admin'
+Updated IAM policy for project [{project_id}].
+bindings:
+- members:
+  - user:{email}
+  role: roles/owner
+- members:
+  - serviceAccount:pulumi-test-sa@{project_id}.iam.gserviceaccount.com
+  role: roles/storage.admin
+etag: BwYgCVJlx0Q=
+version: 1
+```
